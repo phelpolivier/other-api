@@ -1,0 +1,4 @@
+[
+  { "id": 1, "nome": "Metallica", "genero": "Thrash Metal", "integrantes": 4 },
+  { "id": 2, "nome": "Iron Maiden", "genero": "Heavy Metal", "integrantes": 6 }
+]

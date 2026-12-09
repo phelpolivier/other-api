@@ -1,0 +1,11 @@
+{
+    "nome": "metal-api",
+    "version": "1.0.0",
+    "description": "API de gerenciamento de bandas de rock/metal",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js" 
+    },
+    "author": "phelipe",
+    "license": "MIT"
+}
